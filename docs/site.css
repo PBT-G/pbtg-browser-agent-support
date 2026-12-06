@@ -1,0 +1,19 @@
+:root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #182a24; background: #f7f9f7; line-height: 1.65; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; padding: 1.2rem max(1.3rem, calc((100vw - 920px)/2)); background: #fff; border-bottom: 1px solid #dce6dd; }
+.brand { color: #174c36; font-weight: 750; text-decoration: none; }
+nav { display: flex; gap: 1.5rem; }
+a { color: #175c3b; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid #cc8a22; outline-offset: 4px; }
+main { max-width: 780px; padding: 3rem 1.5rem 4rem; margin: auto; }
+.eyebrow { color: #396d50; font-size: .76rem; font-weight: 750; letter-spacing: .12em; }
+h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.13; letter-spacing: -.03em; margin: .55rem 0 1.3rem; }
+h2 { font-size: 1.2rem; margin: 2rem 0 .45rem; }
+p { margin: .6rem 0 1.05rem; }
+.intro { font-size: 1.13rem; }
+.meta { color: #50665a; font-size: .9rem; }
+li { margin: .6rem 0; }
+.links { display: flex; flex-wrap: wrap; gap: 1rem 1.5rem; margin: 1.5rem 0; }
+.links a { font-weight: 700; }
+footer { border-top: 1px solid #dce6dd; padding: 1.5rem; text-align: center; color: #50665a; font-size: .9rem; }

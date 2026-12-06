@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Privacy policy and public support
+    url: https://pbt-g.github.io/pbtg-browser-agent-support/support.html
+    about: Read safe reporting instructions. Do not include sensitive information in public issues.

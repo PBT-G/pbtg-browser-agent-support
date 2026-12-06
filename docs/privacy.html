@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy policy | PBT-G Browser Agent</title><link rel="stylesheet" href="site.css"></head>
+<body>
+<header><a class="brand" href="./">PBT-G Browser Agent</a><nav aria-label="Main navigation"><a aria-current="page" href="privacy.html">Privacy</a><a href="support.html">Support</a></nav></header>
+<main>
+<p class="eyebrow">PRIVACY POLICY</p>
+<h1>How Browser Agent handles information</h1>
+<p class="meta">Updated December 7, 2026 &middot; Version 0.6.11 integration candidate</p>
+<p>This notice describes the candidate extension and the optional local companion and Enterprise development integration. It does not announce a production release or certify a hosted Enterprise service.</p>
+<section><h2>Information used to provide the features</h2>
+<ul>
+<li><strong>Browser activity:</strong> identifiers, titles and URLs of tabs in the profile where you install the extension.</li>
+<li><strong>Website content:</strong> visible page text, document structure and selected elements when you invoke supported inspection or interaction and the applicable permissions allow it.</li>
+<li><strong>Task data:</strong> the instructions, navigation destinations, text, action parameters and selected files that you choose to use.</li>
+<li><strong>Optional network and debugging tools:</strong> when enabled and invoked, request information and debugging data can contain sensitive information, including request or response metadata. Do not intentionally share authentication data or sensitive content unless needed for your authorized task.</li>
+<li><strong>Settings and approvals:</strong> site exclusions, browser permission choices, preferences and metadata required to associate pending decisions with requests.</li>
+</ul><p>Global DOM access and higher-impact browser-tool switches start disabled. The extension can request optional broad HTTP/HTTPS host access when you enable global DOM access. Site exclusions and additional tool controls still apply. A denied operation is not treated as an approval. The extension does not ask for website passwords as a product feature.</p></section>
+<section><h2>Processing and sharing</h2>
+<p>Chrome and the extension process information for the browser features you invoke. If you separately configure the local Native Host and Core, task data and browser context can be sent to that companion. Depending on your configuration, a local model or an external model/service provider may process relevant task or page data. The extension does not send page content to a remote model provider by default; review a separately configured provider's terms before using it.</p>
+<p>Navigation, form entry and user-invoked uploads send the information you choose to the destination website. The candidate extension package does not include an advertising or analytics endpoint intended to send your browsing data to PBT-G. PBT-G does not sell browsing data or use it for personalized advertising.</p></section>
+<section><h2>Optional local Enterprise development features</h2>
+<p>Optional Enterprise pairing communicates with a separately configured local Control Plane at localhost or 127.0.0.1 on port 8787. When you elect to sign in, Microsoft Entra authenticates identity; configured Microsoft Graph checks can verify directory permissions and administrator roles. The service processes tenant and authenticated identity identifiers, membership roles and licensing information. The extension can display tenant, role, plan, seats, enabled features and expiry information. Enterprise identity and licensing do not override browser/site permissions or Guard.</p>
+<p>User-invoked pairing exchanges a one-time code valid for ten minutes for a scoped access token valid for one hour. The extension stores that token in Chrome extension storage. Disconnect removes the local copy; it does not by itself revoke the server token immediately. The local service checks membership and entitlement status; its in-memory pairing state is cleared on restart. Production billing, a hosted Enterprise service, and live Marketplace certification are not part of this candidate.</p></section>
+<section><h2>Storage, retention and controls</h2>
+<p>Chrome extension preferences are stored in your browser profile. You can turn off optional tools or global DOM access, revoke host permissions in Chrome, exclude sites, disconnect Enterprise pairing, disable or remove the extension, and separately uninstall the optional Native Host. Local companion logs, configured data stores and external providers have their own settings and retention practices. Production Enterprise retention and deletion procedures must be established before a production service is offered.</p></section>
+<section><h2>Permissions</h2>
+<p>Chrome permissions include tabs, scripting, debugger, storage, side panel, notifications and native messaging. The candidate also declares the two fixed loopback Enterprise host permissions; optional HTTP/HTTPS access is requested for browser tasks. Chrome may display a debugger or host-access warning. Review permissions before enabling them.</p></section>
+<section><h2>Questions and changes</h2>
+<p>Contact PBT-G through the <a href="support.html">public support page</a>. Public issue discussions are hosted by GitHub; do not place confidential information or personal details there. For a privacy matter requiring private correspondence, make a non-sensitive request to establish an appropriate contact channel. This notice will be revised if the distributed extension or enabled integrations materially change.</p></section>
+</main><footer>PBT-G &middot; <a href="support.html">Support and privacy questions</a></footer>
+</body></html>
